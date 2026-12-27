@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSK3 · Bài 1 · 我们去机场接你们</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="top">
+    <span id="badge"></span>
+    <div id="lname"></div>
+    <nav id="route" aria-label="Các phần của bài"></nav>
+    <button class="chip" id="mapBtn"></button>
+    <span class="chip" id="stars"></span>
+  </header>
+  <main id="slide"></main>
+  <footer id="floor">
+    <!-- LOGO: đặt logo vào #logoSlot -->
+    <div id="logoSlot"></div>
+    <button class="chip" id="allBtn"></button>
+    <!-- THÔNG TIN trung tâm/giáo viên: đặt vào #infoSlot -->
+    <div id="infoSlot"></div>
+    <div id="tools">
+      <button class="chip" id="tocBtn"></button>
+      <button class="sq" id="pyBtn" title="Pinyin" style="font:900 17px var(--ui)">拼</button>
+      <button class="sq" id="penBtn" title="Bảng viết"></button>
+    </div>
+    <div id="nav">
+      <div id="vol"><button id="volBtn" aria-label="Âm lượng" title="Âm lượng"></button><div id="volp" hidden><input type="range" id="volR" min="0" max="100" step="1" orient="vertical" aria-label="Âm lượng"><b id="volN"></b></div></div>
+      <button id="prevBtn" aria-label="Trang trước"></button>
+      <span id="count"></span>
+      <button id="nextBtn" aria-label="Trang sau"></button>
+      <button id="fsBtn" aria-label="Toàn màn hình"></button>
+    </div>
+  </footer>
+  <div class="panel" id="tocp" hidden><div class="ph">Mục lục bài học<button class="btn alt" onclick="this.closest('.panel').hidden=true">Đóng</button></div><div id="tocl"></div></div>
+  <div class="panel" id="mapp" hidden><div class="ph">Bản đồ · 18 bài HSK 3 — bấm vào trạm để đến thẳng<button class="btn alt" onclick="this.closest('.panel').hidden=true">Đóng</button></div><div id="mapg"></div></div>
+  <div id="board" hidden><div class="bt">Bảng viết <span id="bdots" style="display:flex;gap:8px;margin-left:8px"></span><button class="btn alt" id="bEr">Tẩy</button><button class="btn alt" id="bClr">Xoá hết</button><button class="btn alt" id="bClose" style="margin-left:auto">Đóng</button></div><canvas id="bcv"></canvas></div>
+  <div id="toast"></div><div id="fx"></div>
+</div>
+<script src="../thong-tin.js"></script>
+<script src="../shared/css.js"></script>
+<script src="../shared/theme.js"></script>
+<script src="../shared/lessons.js"></script>
+<script src="data.js"></script>
+<script src="../shared/app.js"></script>
+<script>BRAND()</script>
+</body>
+</html>
